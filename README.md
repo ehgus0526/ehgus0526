@@ -49,7 +49,7 @@
       </tr>
       <tr>
         <td><a href="https://gdg.community.dev/gdg-on-campus-gachon-university-seongnam-south-korea/">Google</a></td>
-        <td>GDG on Gachon</td>
+        <td>GDG on Campus Gachon</td>
         <td>Web Part Core member</td>
         <td>2024.09 ~ 2025.06</td>
       </tr>
