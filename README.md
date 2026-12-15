@@ -67,10 +67,10 @@
       <th>Period</th>
     </tr> 
     <tr>
-      <td><a href="https://roominus.kr">Room-In-Us</a></td>
+      <td><a href="https://roominus.kr/landing">Room-In-Us</a></td>
       <td>Frontend Engineer</td>
-      <td>Javascript, React</td>
-      <td>2024.08 ~ 2026.02</td>
+      <td>Typescript, React</td>
+      <td>2024.08 ~ now</td>
     </tr>
     <tr>
       <td><a href="https://gdggcu.netlify.app/">GDG on Gachon</a></td>
